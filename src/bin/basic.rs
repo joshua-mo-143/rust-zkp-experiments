@@ -29,7 +29,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let circuit = SimpleCircuit::<Fr> {
         input1: Some(5),
         input2: Some(7),
-        expected: Some(Fr::from(13u32)),
+        expected: Some(Fr::from(12u32)),
         _ty: PhantomData,
     };
 
